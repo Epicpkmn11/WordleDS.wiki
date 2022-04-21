@@ -1,5 +1,10 @@
 > ⚠️ This page is a WIP, expect more detail soon
 
+## Selecting a mod
+1. Open settings
+2. Click the arrow by the "Mod" option
+3. Select the mod you want to use
+
 ## Mod folder
 A mod folder is any folder inside of `sd:/_nds/WordleDS`. These can have any name, but using ASCII characters only is recommended so that it displays correctly with the default font.
 
@@ -16,5 +21,4 @@ A mod folder is any folder inside of `sd:/_nds/WordleDS`. These can have any nam
 - [Fonts](https://github.com/Epicpkmn11/WordleDS/tree/main/data) are the same names as in the repo
 
 ## Other info
-- Then (for now) open `sd:/_nds/WordleDS/settings.json` (run the new version once to make this) in a text editor and change the `"mod"` to the name of your mod folder, I'll add a way to change in settings tomorrow
 - Stats are stored individually for each mod at `sd:/_nds/WordleDS/mod/stats.json`
