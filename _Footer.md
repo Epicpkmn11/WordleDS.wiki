@@ -1,0 +1,1 @@
+If you need help, please create a [discussion](https://github.com/Epicpkmn11/WordleDS/discussions) here on GitHub
