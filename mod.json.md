@@ -2,7 +2,8 @@ The `mod.json` file controls most of the behavior of Wordle DS. For more general
 
 Note that JSON is **extremely** picky about formatting, a single comma out of place will make your whole mod.json fail to load, if you have issues try loading your mod.json using a [JSON formatter/validator](https://jsonformatter.curiousconcept.com/) and it can likely fix it for you or at least point towards the issue.
 
-### ExamplesThe `mod.json` file controls most of the behavior of Wordle DS. For more general details on modding Wordle DS please see the [modding page](modding).
+### Examples
+The `mod.json` file controls most of the behavior of Wordle DS. For more general details on modding Wordle DS please see the [modding page](modding).
 
 Note that JSON is **extremely** picky about formatting, a single comma out of place will make your whole mod.json fail to load, if you have issues try loading your mod.json using a [JSON formatter/validator](https://jsonformatter.curiousconcept.com/) and it can likely fix it for you or at least point towards the issue.
 
