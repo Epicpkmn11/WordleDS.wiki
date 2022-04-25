@@ -9,7 +9,7 @@ This is maximum guesses the player is allowed. It can be any integer number betw
 ### `wordleOffset`
 This is the offset of the day 1 from the official Wordle. To calculate this value subtract the day you want from the current Wordle day. For example if the current Wordle is 309 and you want the current day to be 150 in your mod, 309 - 150 = 159 so your `wordleOffset` would be `159`.
 
-Note that Wordle started on day 0, not day 1, so the first item in your [`choices` array](#choices) will be for day 0. If you need your mod to start on day 1 instead then take the last item of your `choices` array and move it to the front, it will still be the same number as the word list loops at the end.
+Note that Wordle started on day 0, not day 1, so the first item in your [`choices` array](#words) will be for day 0. If you need your mod to start on day 1 instead then take the last item of your `choices` array and move it to the front, it will still be the same number as the word list loops at the end.
 
 For the current day to be the first day (day 0) simply use the current Wordle day number.
 
