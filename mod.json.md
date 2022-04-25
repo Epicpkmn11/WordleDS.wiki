@@ -1,7 +1,7 @@
 The `mod.json` file controls most of the behavior of Wordle DS. For more general details on modding Wordle DS please see the [modding page](modding).
 
 ### Examples
-In [the repo](https://github.com/Epicpkmn11/WordleDS/tree/main/resources/mod%20examples) there are several example mods, each of which has a mod.json. The [No spoilers mod.json](https://github.com/Epicpkmn11/WordleDS/blob/main/resources/mod%20examples/No%20spoilers/mod.json) is recommended as a basis for other mods as it contains all editable values set to their default values except the [`choices` array](#choices) has been cleared as to avoid accidentally spoiling future words for yourself. If you are confused on how the `choices` array should be, there is also the [Default example](https://github.com/Epicpkmn11/WordleDS/blob/main/resources/mod%20examples/Default/mod.json) which contains everything and is exactly the same as the base game.
+In [the repo](https://github.com/Epicpkmn11/WordleDS/tree/main/resources/mod%20examples) there are several example mods, each of which has a mod.json. The [No spoilers mod.json](https://github.com/Epicpkmn11/WordleDS/blob/main/resources/mod%20examples/No%20spoilers/mod.json) is recommended as a basis for other mods as it contains all editable values set to their default values except the [`choices` array](#words) has been cleared as to avoid accidentally spoiling future words for yourself. If you are confused on how the `choices` array should be, there is also the [Default example](https://github.com/Epicpkmn11/WordleDS/blob/main/resources/mod%20examples/Default/mod.json) which contains everything and is exactly the same as the base game.
 
 ### `maxGuesses`
 This is maximum guesses the player is allowed. It can be any integer number between 1 and 6.
