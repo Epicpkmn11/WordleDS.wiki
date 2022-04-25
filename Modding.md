@@ -41,3 +41,6 @@ Fonts must be NFTR files using the same names as [in the repo](https://github.co
 Stats are stored individually for each mod at `sd:/_nds/WordleDS/[mod folder]/stats.json`.
 
 A file named `share.txt` will be created with a sharable emoji grid inside your mod folder on completion of each day.
+
+## Sharing your mod
+To share your mod you can post to to the [mod sharing discussion](https://github.com/Epicpkmn11/WordleDS/discussions/12) here on GitHub.
