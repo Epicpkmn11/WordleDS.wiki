@@ -1,5 +1,5 @@
 ## Adding a mod
-1. Download or [create](#creating-a-mod) the mod you want to use
+1. [Download](https://github.com/Epicpkmn11/WordleDS/discussions/12) or [create](#creating-a-mod) the mod you want to use
 2. Put the mod in `sd:/_nds/WordleDS` on your SD card
    - If it is in a ZIP file you will need to extract that, the files should be such that you have `sd:/_nds/WordleDS/[name of the mod]` with all of the mod's files (`mod.json`, etc) inside of that folder
 
