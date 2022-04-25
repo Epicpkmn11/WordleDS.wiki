@@ -3,6 +3,16 @@
 2. Put the mod in `sd:/_nds/WordleDS` on your SD card
    - If it is in a ZIP file you will need to extract that, the files should be such that you have `sd:/_nds/WordleDS/[name of the mod]` with all of the mod's files (`mod.json`, etc) inside of that folder
 
+If you're on 3DS you can download mods from Universal-Updater using the Wordle DS Mods UniStore. To get this UniStore:
+1. Open Universal-Updater and go to settings
+2. Click `Select UniStore...`
+3. Click the + button at the bottom
+4. Scroll one **past the end of the list**
+   - This is a bug in the current release of Universal-Updater and will be fixed by the next version
+5. Once it downloads, select `wordle-ds.unistore`
+
+You can now download any Wordle DS mod from the official repository, they will be automatically downloaded and extracted to the correct location ready for you to select in game.
+
 ## Selecting a mod
 1. Open settings
 2. Click the arrow by the "Mod" option
