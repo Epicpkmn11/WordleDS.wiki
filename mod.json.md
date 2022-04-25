@@ -3,11 +3,6 @@ The `mod.json` file controls most of the behavior of Wordle DS. For more general
 Note that JSON is **extremely** picky about formatting, a single comma out of place will make your whole mod.json fail to load, if you have issues try loading your mod.json using a [JSON formatter/validator](https://jsonformatter.curiousconcept.com/) and it can likely fix it for you or at least point towards the issue.
 
 ### Examples
-The `mod.json` file controls most of the behavior of Wordle DS. For more general details on modding Wordle DS please see the [modding page](modding).
-
-Note that JSON is **extremely** picky about formatting, a single comma out of place will make your whole mod.json fail to load, if you have issues try loading your mod.json using a [JSON formatter/validator](https://jsonformatter.curiousconcept.com/) and it can likely fix it for you or at least point towards the issue.
-
-### Examples
 In [the repo](https://github.com/Epicpkmn11/WordleDS/tree/mods/examples) there are several example mods, each of which has a mod.json. The [No spoilers mod.json](https://github.com/Epicpkmn11/WordleDS/blob/mods/examples/No%20spoilers/mod.json) is recommended as a basis for other mods as it contains all editable values set to their default values except the [`choices` array](#words) has been cleared as to avoid accidentally spoiling future words for yourself. If you are confused on how the `choices` array should be, there is also the [Default example](https://github.com/Epicpkmn11/WordleDS/blob/mods/examples/Default/mod.json) which contains everything and is exactly the same as the base game.
 
 ### `maxGuesses`
