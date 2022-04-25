@@ -19,6 +19,8 @@ You can now download any Wordle DS mod from the official repository, they will b
 3. Select the mod you want to use
 
 ## Creating a mod
+All mod elements except the mod folder itself are optional, so for example if you just want to edit graphics you don't need a mod.json and if you just want to edit the word lists you don't need any GRF files. If you just want a second copy of your stats for multiple people to play you can even just use an empty folder.
+
 ### Mod folder
 The mod folder is any folder inside of `sd:/_nds/WordleDS`. These can have any name, but using only ASCII characters is recommended so that it displays correctly with the default font.
 
