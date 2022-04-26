@@ -34,7 +34,7 @@ Wordle DS music must be in the form of [module file](https://en.wikipedia.org/wi
 
 To convert a module in in the `.it`, `.mod`, `.s3m`, or `.xm` formats to `.msl` for Wordle DS, use the following mmutil command:
 ```bash
-mmutil -d [module] -oWordleDS.msl
+mmutil -d [module] -omusic.msl
 ```
 
 ### Graphics
