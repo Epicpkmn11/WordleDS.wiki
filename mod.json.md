@@ -7,6 +7,9 @@ Everything in the mod.json is optional and will default to what it is in the bas
 ### Examples
 In [the repo](https://github.com/Epicpkmn11/WordleDS/tree/mods/examples) there are several example mods, each of which has a mod.json. The [No spoilers mod.json](https://github.com/Epicpkmn11/WordleDS/blob/mods/examples/No%20spoilers/mod.json) is recommended as a basis for other mods as it contains all editable values set to their default values except the [`choices` array](#words) has been cleared as to avoid accidentally spoiling future words for yourself. If you are confused on how the `choices` array should be, there is also the [Default example](https://github.com/Epicpkmn11/WordleDS/blob/mods/examples/Default/mod.json) which contains everything and is exactly the same as the base game.
 
+### `minVersion`
+This allows you to set a minimum version of Wordle DS required to load your mod. It's recommended to leave this out unless your mod is known to be broken on a lower version.
+
 ### `maxGuesses`
 This is maximum guesses the player is allowed. It can be any integer number between 1 and 6.
 
