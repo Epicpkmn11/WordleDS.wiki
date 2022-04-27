@@ -32,7 +32,7 @@ The `music.msl` file in your mod folder is the background music of Wordle DS. Du
 
 Wordle DS music must be in the form of [module file](https://en.wikipedia.org/wiki/Module_file). Module files are sequenced akin to a MIDI file, so you cannot convert a normal streamed audio file into a module without remaking it from scratch. Many modules can be found on websites such as [The Mod Archive](https://modarchive.org).
 
-To convert a module in in the `.it`, `.mod`, `.s3m`, or `.xm` formats to `.msl` for Wordle DS, use the following mmutil command:
+To convert a module in the `.it`, `.mod`, `.s3m`, or `.xm` formats to `.msl` for Wordle DS, use the following mmutil command:
 ```bash
 mmutil -d [module] -omusic.msl
 ```
