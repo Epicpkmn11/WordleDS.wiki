@@ -42,7 +42,7 @@ All images in Wordle DS can be customized using GRF files in your mod folder wit
 
 For an example of how to convert `.png` or `.bmp` images to `.grf` for Wordle DS please see the [png folder of the Wordle (ES) example mod](https://github.com/Epicpkmn11/WordleDS/tree/main/resources/mod%20examples/Wordle%20(ES)/png). You can also upload your `.png`/`.bmp` and `.grit` files to [this web app](https://grit.ピケ.コム) if you do not have access to the grit terminal command. For `.grit` files not in the Wordle (ES) example, download them from the gfx folder of the repo, linked above.
 
-The more complex images in Wordle DS also have their source [GIMP](https://www.gimp.org) files in the [resources folder](https://github.com/Epicpkmn11/WordleDS/tree/main/resources) of the repo.
+The more complex images in Wordle DS also have their source [GIMP](https://www.gimp.org) files in the [resources folder](https://github.com/Epicpkmn11/WordleDS/tree/main/resources) of the repo. If you can't use GIMP, [Photopea](https://www.photopea.com/) is an online editor able to use GIMP files, however it seems to struggle with paletted images.
 
 When editing the keyboard keys or letter tiles images, be sure to update the `letters` array of the [mod.json](mod.json) file.
 
