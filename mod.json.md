@@ -8,7 +8,12 @@ Everything in the mod.json is optional and will default to what it is in the bas
 In [the repo](https://github.com/Epicpkmn11/WordleDS/tree/mods/examples) there are several example mods, each of which has a mod.json. The [No spoilers mod.json](https://github.com/Epicpkmn11/WordleDS/blob/mods/examples/No%20spoilers/mod.json) is recommended as a basis for other mods as it contains all editable values set to their default values except the [`choices` array](#words) has been cleared as to avoid accidentally spoiling future words for yourself. If you are confused on how the `choices` array should be, there is also the [Default example](https://github.com/Epicpkmn11/WordleDS/blob/mods/examples/Default/mod.json) which contains everything and is exactly the same as the base game.
 
 ### `minVersion`
-This allows you to set a minimum version of Wordle DS required to load your mod. It's recommended to leave this out unless your mod is known to be broken on a lower version.
+This allows you to set a minimum version of Wordle DS required to load your mod. This must be set to `"v2.1.0"` to use some of the newly added features:
+- Average time in stats menu
+- Share message menu
+- Movable toggles in settings
+
+If you don't change anything that requires it and your mod isn't known to be broken in older versions it's recommended to leave this out.
 
 ### `maxGuesses`
 This is maximum guesses the player is allowed. It can be any integer number between 1 and 6.
@@ -28,10 +33,21 @@ These are the various messages used in Wordle DS. Their use should be self expla
 
 In `nthMustBeX` the first `%s` is the numbers entry in [`numberSuffixes`](#numbersuffixes).
 
+### `shareMsg`
+> ℹ️ Added in v2.1.0
+
+These are the customizable strings in the sharable results. `time` and `timeHour` are used for the timer, with `timeHour` being used if it took over an hour to complete. `streak` is used for the current streak. It's recommended to start these strings with a space.
+
 ### `emoji`
 These are the emoji used in the emoji grid, they can be any strings of text and are not actually required to be emoji however keeping them the same width is recommended.
 
 `greenAlt` and `yellowAlt` are used when the player has high contrast mode enabled.
+
+### `settings`
+> ℹ️ Added in v2.1.0    
+> ⚠️ Requires `minVersion` ≥ `"v2.1.0"`
+
+Allows you to set where the toggles should be drawn and the touch positions for the toggles and buttons. Requires arrays in the format: `[X, Y, Width, Height]`
 
 ### `howto`
 These are the words and colors to be used in the how to menu. There must be no more than 3 words with a maximum length of 9 letters each. The colors must be a single array with the same number of items as all of the words combined. Each color must be `green`, `yellow` or `white`. `white` tiles will not flip over.
