@@ -36,7 +36,7 @@ In `nthMustBeX` the first `%s` is the numbers entry in [`numberSuffixes`](#numbe
 ### `shareMsg`
 > ℹ️ Added in v2.1.0
 
-These are the customizable strings in the sharable results. `time` and `timeHour` are used for the timer, with `timeHour` being used if it took over an hour to complete. `streak` is used for the current streak. It's recommended to start these strings with a space.
+These are the customizable strings in the sharable results. `time` and `timeHour` are used for the timer, with `timeHour` being used if it took over an hour to complete. `streak` is used for the current streak and `streakLoss` is used the day you break your streak. It's recommended to start these strings with a space.
 
 ### `emoji`
 These are the emoji used in the emoji grid, they can be any strings of text and are not actually required to be emoji however keeping them the same width is recommended.
