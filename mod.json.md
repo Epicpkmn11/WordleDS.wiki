@@ -18,6 +18,15 @@ If you don't change anything that requires it and your mod isn't known to be bro
 ### `maxGuesses`
 This is maximum guesses the player is allowed. It can be any integer number between 1 and 6.
 
+### `infinite`
+> ℹ️ Added in v2.2.0    
+
+If `true` Wordle DS will run in infinite mode for this mod, which makes the following changes:
+- The word is random every time you load it
+- Missing a day does not break your streak, only failing or skipping a word
+- The share message includes the word instead of a number, since the words are not tied to a day
+- The refresh button is always available
+
 ### `wordleOffset`
 This is the offset of the day 1 from the official Wordle. To calculate this value subtract the day you want from the current Wordle day. For example if the current Wordle is 309 and you want the current day to be 150 in your mod, 309 - 150 = 159 so your `wordleOffset` would be `159`.
 
