@@ -13,6 +13,8 @@ This allows you to set a minimum version of Wordle DS required to load your mod.
 - Share message menu
 - Movable toggles in settings
 
+This must be set to `"v2.2.0"` to use the new settings redesign with a Game Options page.
+
 If you don't change anything that requires it and your mod isn't known to be broken in older versions it's recommended to leave this out.
 
 ### `maxGuesses`
